@@ -1,8 +1,8 @@
 # Hi, I'm Utkarsha Shirole 👋
 
-I'm a cybersecurity professional with a strong foundation in **Information Security, Risk Management, and Security Engineering**. Currently pursuing my Master's in Cybersecurity at Northeastern University, my experience spans GRC (Governance, Risk, and Compliance), vulnerability management, third-party risk assessments, and secure system design—where I've developed practical solutions to protect critical assets and strengthen security postures across financial services and technology organizations.
+I'm a cybersecurity professional with a strong foundation in **Information Security, Risk Management, and Security Engineering**. Recent Master's in Cybersecurity from Northeastern University, my experience spans GRC (Governance, Risk, and Compliance), vulnerability management, third-party risk assessments, and secure system design—where I've developed practical solutions to protect critical assets and strengthen security postures across financial services and technology organizations.
 
-I'm actively seeking **full-time opportunities in Cybersecurity** starting Spring 2025, where I can leverage my technical skills, analytical mindset, and hands-on experience in security operations. I'm especially passionate about **application security, risk management, cloud security, and building resilient security programs** that protect organizations while enabling business growth.
+I'm actively seeking **full-time opportunities in Cybersecurity** starting Spring 2026, where I can leverage my technical skills, analytical mindset, and hands-on experience in security operations. I'm especially passionate about **application security, risk management, cloud security, and building resilient security programs** that protect organizations while enabling business growth.
 
 ## 🔧 Technical Toolkit
 
@@ -17,18 +17,6 @@ I'm actively seeking **full-time opportunities in Cybersecurity** starting Sprin
 **Platforms & Tools:** ServiceNow, Confluence, Microsoft Office 365, SharePoint, MyAccess
 
 **Certifications:** CompTIA Security+ (SY0-701)
-
-## 🎯 Currently Working On
-
-- Building automated security monitoring solutions and risk assessment workflows
-- Developing Python scripts for security automation and operational efficiency
-- Exploring AI-driven security solutions and adaptive authentication systems
-
-## 🌱 Currently Learning
-
-- Advanced threat detection and incident response strategies
-- Cloud security architecture and zero-trust implementation
-- Security automation and orchestration (SOAR)
 
 ## 💼 Professional Experience
 
@@ -54,7 +42,7 @@ Boston, Massachusetts
 ## 🎓 Education
 
 **Master of Science in Computer Information Systems (Cybersecurity)** 
-Northeastern University, Khoury College of Computer Sciences | 2023 - Present
+Northeastern University, Khoury College of Computer Sciences | 2023 - 2025
 
 **Bachelor of Technology in Computer Science and Engineering**  
 MIT World Peace University, Pune, India | 2017 - 2021
